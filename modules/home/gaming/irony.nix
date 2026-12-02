@@ -8,11 +8,11 @@
 
   irony-pkg = pkgs.stdenv.mkDerivation rec {
     pname = "irony-mod-manager-pkg";
-    version = "1.27.162";
+    version = "1.27.206";
 
     src = pkgs.fetchurl {
       url = "https://github.com/bcssov/IronyModManager/releases/download/v${version}/linux-x64.zip";
-      hash = "sha256-+W/XaSqTNTwjhq4tPy8tXZBHOQ+u8eEObCYmLgGQ0eo=";
+      hash = "sha256-/1eK/BUPuwE/+Ivt4RGdbYqjM151GXy6duEAUICRd1o=";
     };
 
     nativeBuildInputs = [pkgs.unzip];

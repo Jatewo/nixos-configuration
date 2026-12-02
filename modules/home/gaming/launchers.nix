@@ -21,7 +21,13 @@ in {
           jdk21
           jdk25
         ];
-        additionalLibs = [xorg.libXcursor];
+        additionalLibs = [
+          libXcursor
+          libGL
+          vulkan-loader
+          glfw
+          openal
+        ];
       })
       xclicker
     ];

@@ -19,6 +19,7 @@ in {
     programs.nixvim = {
       enable = true;
       defaultEditor = true;
+      nixpkgs.source = inputs.nixpkgs;
 
       viAlias = true;
       vimAlias = true;

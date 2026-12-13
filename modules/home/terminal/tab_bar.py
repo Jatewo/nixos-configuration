@@ -273,10 +273,16 @@ def draw_tab(
     is_last: bool,
     extra_data: ExtraData,
 ) -> int:
-    _ = (draw_data, before, max_title_length, extra_data)
+    _ = (draw_data, before, max_title_length)
     global center
     global timer_id
     global active_index
+
+    if extra_data.for_layout:
+        return screen.cursor.x
+
+    if index == 1:
+        center = []
 
     if timer_id is None:
         timer_id = add_timer(redraw_tab_bar, REFRESH_TIME, True)

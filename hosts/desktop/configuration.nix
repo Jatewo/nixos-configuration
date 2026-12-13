@@ -24,10 +24,6 @@
   environment.variables.VISUAL = lib.mkOverride 900 "nvim";
   environment.variables.SUDO_EDITOR = lib.mkOverride 900 "nvim";
 
-  nixpkgs.config.permittedInsecurePackages = [
-    "libsoup-2.74.3"
-  ];
-
   boot.loader.efi.canTouchEfiVariables = true; # Bootloader
 
   boot.kernelPackages = pkgs.linuxPackages; # Use latest kernel.

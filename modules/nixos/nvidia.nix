@@ -1,6 +1,4 @@
 {config, ...}: {
-  nixpkgs.config.allowUnfree = true;
-
   boot.kernelParams = [
     "nvidia-drm.modeset=1" # Enable DRM kernel mode setting for NVIDIA
     "usbcore.autosuspend=-1" # Disable USB autosuspend

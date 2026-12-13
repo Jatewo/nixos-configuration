@@ -23,14 +23,13 @@
             only_scope = false;
             only_current = false;
           };
-          # 1. Turn OFF the chunk (this stops it from trying to draw boxes)
+          # Show the current scope as a chunk.
           chunk = {
             enabled = true;
           };
-          # 2. Turn ON the scope (this is the single active vertical line)
+          # Highlight the active scope using Treesitter.
           scope = {
             enabled = true;
-            # 3. Disable treesitter to force strict whitespace-based alignment
             treesitter = {
               enabled = true;
             };

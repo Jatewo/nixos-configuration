@@ -1,9 +1,9 @@
 {
   plugins.neo-tree = {
     enable = true;
-    enablePreviewMode = true;
     settings = {
-      closeIfLastWindow = true;
+      close_if_last_window = true;
+      enablePreviewMode = true;
 
       filesystem = {
         use_libuv_file_watcher = true;

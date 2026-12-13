@@ -17,6 +17,7 @@
     ../../modules/nixos/bluetooth.nix
     ../../modules/nixos/nvidia.nix
     ../../modules/nixos/razer.nix
+    ../../modules/nixos/graphics.nix
   ];
 
   environment.variables.EDITOR = lib.mkOverride 900 "nvim";

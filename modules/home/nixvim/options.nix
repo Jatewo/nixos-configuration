@@ -37,7 +37,7 @@ in {
   };
 
   # Per-language overrides
-  files."ftplugin/pythonl.lua".opts = {
+  files."ftplugin/python.lua".opts = {
     shiftwidth = 4;
     tabstop = 4;
     softtabstop = 4;

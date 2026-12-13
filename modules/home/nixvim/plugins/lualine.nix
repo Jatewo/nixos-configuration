@@ -19,10 +19,7 @@
                 local file = vim.fn.expand("%")
                 if file == "" then return nil end
 
-                local handle = io.popen("git diff --shortstat HEAD -- " .. file .. " 2>/dev/null")
-                if not handle then return nil end
-                local result = handle:read("*a")
-                handle:close()
+                local result = vim.system({ "git", "diff", "--shortstat", "HEAD", "--", file }, { text = true }):wait().stdout
 
                 if result == "" then return nil end
 

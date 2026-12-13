@@ -11,7 +11,14 @@ in {
   };
 
   config = lib.mkIf cfg.enable {
-    programs.zsh.enable = true;
+    programs.zsh = {
+      enable = true;
+      initContent = ''
+        bindkey '\e[1;5D' backward-word
+        bindkey '\e[1;5C' forward-word
+        bindkey '^H' backward-kill-word
+      '';
+    };
 
     programs.starship = {
       enable = true;
